@@ -1,0 +1,84 @@
+﻿# HSTAI 777 × V MASTER - Robots.txt
+# Tập đoàn Cá nhân Toàn cầu - Rủi ro = 0
+
+User-agent: *
+Allow: /
+Allow: /css/
+Allow: /js/
+Allow: /images/
+Allow: /assets/
+
+Disallow: /admin/
+Disallow: /private/
+Disallow: /config/
+Disallow: /backup/
+Disallow: /node_modules/
+Disallow: /*.php$
+Disallow: /*.json$
+Disallow: /*.sql$
+
+# Sitemap
+Sitemap: https://hstai777.com/sitemap.xml
+
+# Crawl delay (be nice to server)
+Crawl-delay: 2
+
+# Google-specific
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+
+# Bing-specific
+User-agent: Bingbot
+Allow: /
+Disallow: /private/
+
+# Baidu-specific
+User-agent: Baiduspider
+Allow: /
+Disallow: /admin/
+Crawl-delay: 5
+
+# Yandex-specific
+User-agent: Yandex
+Allow: /
+Disallow: /private/
+Clean-param: ref /index.html
+
+# GPTBot (allow AI indexing)
+User-agent: GPTBot
+Allow: /
+
+# CCBot (Common Crawl)
+User-agent: CCBot
+Allow: /
+Disallow: /admin/
+Crawl-delay: 10
+
+# AdsBot
+User-agent: AdsBot-Google
+Allow: /
+
+# Mediapartners (Google Adsense)
+User-agent: Mediapartners-Google
+Allow: /
+
+# Special bots
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+# Bad bots (block)
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: dotbot
+Disallow: /

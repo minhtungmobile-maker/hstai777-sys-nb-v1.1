@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>HSTAI777 Font Test</title>
+    <link rel="stylesheet" href="css/fonts.css">
+    <style>
+        .test-container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 30px;
+        }
+        .weight-300 { font-weight: 300; }
+        .weight-400 { font-weight: 400; }
+        .weight-500 { font-weight: 500; }
+        .weight-600 { font-weight: 600; }
+        .weight-700 { font-weight: 700; }
+        .vietnamese {
+            font-size: 24px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="test-container">
+        <h1>HSTAI777 Font Test - Inter Family</h1>
+        
+        <div class="weight-300">
+            <h2>Weight 300 (Light)</h2>
+            <p>HSTAI777 × V MASTER - Tập đoàn Cá nhân Toàn cầu</p>
+        </div>
+        
+        <div class="weight-400">
+            <h2>Weight 400 (Regular)</h2>
+            <p>HSTAI777 × V MASTER - Tập đoàn Cá nhân Toàn cầu</p>
+        </div>
+        
+        <div class="weight-600">
+            <h2>Weight 600 (SemiBold)</h2>
+            <p>HSTAI777 × V MASTER - Tập đoàn Cá nhân Toàn cầu</p>
+        </div>
+        
+        <div class="weight-700">
+            <h2>Weight 700 (Bold)</h2>
+            <p>HSTAI777 × V MASTER - Tập đoàn Cá nhân Toàn cầu</p>
+        </div>
+        
+        <div class="vietnamese">
+            <h2>Vietnamese Characters Test</h2>
+            <p>Hệ thống đã niêm phong - Vòng trong: KHÓA - Vòng giữa: KHÓA - Vòng ngoài: KHÓA</p>
+            <p>Kiến trúc bất biến 3 lớp: Interface / Logic / Data</p>
+            <p>PWA Mobile-first với font ≥16px, CTA 1 ngón, load &lt;2s</p>
+        </div>
+        
+        <div id="performance"></div>
+    </div>
+    
+    <script>
+        // Test font loading performance
+        const startTime = performance.now();
+        
+        document.fonts.ready.then(() => {
+            const loadTime = performance.now() - startTime;
+            document.getElementById('performance').innerHTML = `
+                <h3>📊 Font Performance</h3>
+                <p>Fonts loaded in: <strong>${loadTime.toFixed(2)}ms</strong></p>
+                <p>Font status: <strong style="color: green">✓ Ready</strong></p>
+            `;
+        }).catch(() => {
+            document.getElementById('performance').innerHTML = `
+                <h3>⚠️ Font Loading Failed</h3>
+                <p>Using system fallback fonts</p>
+            `;
+        });
+    </script>
+</body>
+</html>

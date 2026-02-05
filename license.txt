@@ -1,0 +1,61 @@
+﻿
+---
+
+## 📄 **11. FILE: LICENSE** (Giấy phép)
+```text
+HSTAI 777 × V MASTER COMMERCIAL LICENSE
+Version 1.0, February 2025
+
+Copyright (c) 2025 HSTAI 777 × V MASTER. All rights reserved.
+
+1. GRANT OF LICENSE
+This license grants you, the purchaser, an ongoing, non-exclusive, worldwide license to use the HSTAI 777 × V MASTER System ("the System").
+
+2. CAN DO
+✅ Use the System for your own business
+✅ Modify frontend content (text, images, colors)
+✅ Deploy on unlimited domains you own
+✅ Use for client projects (with proper attribution)
+✅ Receive updates and security patches
+✅ Get technical support (standard tier)
+
+3. CANNOT DO
+❌ Resell, redistribute, or sublicense the System
+❌ Use for SaaS platforms serving multiple clients
+❌ Remove copyright notices or attribution
+❌ Reverse engineer the VMASTER_CORE technology
+❌ Use in illegal, immoral, or offensive activities
+❌ Claim ownership of the IP
+
+4. IP PROTECTION
+The VMASTER_CORE technology remains the intellectual property of HSTAI 777 × V MASTER. You license the use, not own the technology.
+
+5. WARRANTY
+The System is provided "as is" without warranty of any kind. We are not liable for any damages arising from the use of the System.
+
+6. TERMINATION
+This license is terminated if you breach any terms. Upon termination, you must cease using the System and destroy all copies.
+
+7. GOVERNING LAW
+This agreement is governed by the laws of Vietnam and international IP treaties.
+
+8. PRICING & ROYALTIES
+- Personal Use: One-time fee (as purchased)
+- Commercial Use: 10% revenue share on projects > $100,000
+- Enterprise: Custom licensing agreement
+
+9. SUPPORT
+- Email support: 30 days included
+- Priority support: Available as add-on
+- Updates: 1 year included
+
+10. ATTRIBUTION
+You must include "Powered by HSTAI 777 × V MASTER" in the footer of all deployed instances.
+
+By using the System, you agree to these terms.
+
+---
+HSTAI 777 × V MASTER
+Contact: legal@hstai777.com
+Website: https://hstai777.com
+System Status: SEALED 🔐

@@ -1,0 +1,29 @@
+﻿<!-- Font Loading Optimization -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="css/fonts.css">
+<link rel="preload" as="font" href="assets/fonts/Inter-Regular.woff2" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" as="font" href="assets/fonts/Inter-Bold.woff2" type="font/woff2" crossorigin="anonymous">
+
+<!-- Critical CSS with font-display: swap -->
+<style>
+  /* Critical font faces - inline for immediate rendering */
+  @font-face {
+    font-family: 'Inter Fallback';
+    font-style: normal;
+    font-weight: 400;
+    src: local('Arial'), local('Helvetica');
+    ascent-override: 90%;
+    descent-override: 22%;
+    line-gap-override: 0%;
+    size-adjust: 105%;
+  }
+  
+  .fonts-loading body {
+    font-family: 'Inter Fallback', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+</style>
+
+<noscript>
+  <!-- Fallback for no JavaScript -->
+  <link rel="stylesheet" href="css/fonts.css">
+</noscript>

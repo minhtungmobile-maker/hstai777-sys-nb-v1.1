@@ -1,0 +1,21 @@
+﻿{
+  "name": "HSTAI 777 × V MASTER",
+  "short_name": "HSTAI777",
+  "description": "Tập đoàn Cá nhân Toàn cầu - Rủi ro = 0",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a237e",
+  "theme_color": "#00695c",
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

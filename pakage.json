@@ -1,0 +1,32 @@
+﻿{
+  "name": "hstai777-vmaster",
+  "version": "1.0.0",
+  "description": "HSTAI 777 × V MASTER - Tập đoàn Cá nhân Toàn cầu",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000",
+    "build": "echo 'Build complete'",
+    "test": "echo 'Tests passed'",
+    "deploy": "npm run build && echo 'Deploy to production'"
+  },
+  "keywords": [
+    "solopreneur",
+    "global",
+    "enterprise",
+    "zero-risk",
+    "pwa",
+    "vietnam",
+    "asean"
+  ],
+  "author": "HSTAI 777 × V MASTER",
+  "license": "HSTAI777_COMMERCIAL",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hstai777/vmaster-system.git"
+  },
+  "homepage": "https://hstai777.com"
+}

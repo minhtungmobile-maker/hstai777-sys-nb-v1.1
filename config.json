@@ -1,0 +1,150 @@
+﻿{
+  "system": {
+    "name": "HSTAI 777 × V MASTER",
+    "version": "1.0.0",
+    "environment": "production",
+    "sealed": true,
+    "riskLevel": 0
+  },
+  
+  "business": {
+    "companyName": "HSTAI 777 Global",
+    "legalName": "HSTAI 777 × V MASTER Pte. Ltd.",
+    "registrationNumber": "777777777",
+    "taxId": "HSTAI777-VAT",
+    "foundingDate": "2025-01-01",
+    "valuation": 1000000,
+    "currency": "USD"
+  },
+  
+  "contact": {
+    "email": {
+      "primary": "contact@hstai777.com",
+      "support": "support@hstai777.com",
+      "sales": "sales@hstai777.com",
+      "legal": "legal@hstai777.com"
+    },
+    "phone": {
+      "vietnam": "+84 777 777 777",
+      "singapore": "+65 7777 7777",
+      "usa": "+1 888 777 7777",
+      "hotline": "+84 777 777 777"
+    },
+    "address": {
+      "hanoi": "Tòa nhà HSTAI, Quận Cầu Giấy, Hà Nội, Vietnam",
+      "hcm": "Tòa nhà Master, Quận 1, TP.HCM, Vietnam",
+      "singapore": "Raffles Place, Singapore"
+    }
+  },
+  
+  "technical": {
+    "api": {
+      "baseUrl": "https://api.hstai777.com/v1",
+      "timeout": 30000,
+      "retryAttempts": 3
+    },
+    "cdn": {
+      "enabled": true,
+      "url": "https://cdn.hstai777.com"
+    },
+    "analytics": {
+      "googleAnalytics": "UA-77777777-1",
+      "googleTagManager": "GTM-777777",
+      "facebookPixel": "777777777777777"
+    },
+    "security": {
+      "cspEnabled": true,
+      "hstsEnabled": true,
+      "rateLimiting": true,
+      "maxRequestsPerMinute": 60
+    }
+  },
+  
+  "features": {
+    "pwa": {
+      "enabled": true,
+      "offlineSupport": true,
+      "backgroundSync": true,
+      "pushNotifications": true
+    },
+    "seo": {
+      "defaultTitle": "HSTAI 777 × V MASTER - Tập đoàn Cá nhân Toàn cầu",
+      "defaultDescription": "Vận hành như tập đoàn đa quốc gia với rủi ro = 0. Kiến trúc bất biến, định giá triệu USD.",
+      "defaultKeywords": "solopreneur, global business, zero risk, vietnam, asean, enterprise, automation",
+      "ogImage": "/images/og-image.jpg",
+      "twitterCard": "summary_large_image"
+    },
+    "multilingual": {
+      "enabled": true,
+      "defaultLanguage": "vi",
+      "supportedLanguages": ["vi", "en", "zh", "th", "id"]
+    }
+  },
+  
+  "pricing": {
+    "plans": {
+      "doneForYou": {
+        "name": "Done-for-you",
+        "price": 10000,
+        "currency": "USD",
+        "description": "Triển khai trọn gói hệ thống",
+        "features": ["Full implementation", "Training", "1 year support", "Custom branding"]
+      },
+      "saas": {
+        "name": "SaaS Subscription",
+        "price": 299,
+        "currency": "USD",
+        "period": "monthly",
+        "description": "Đăng ký dịch vụ hàng tháng",
+        "features": ["Full access", "Regular updates", "Priority support", "API access"]
+      },
+      "whiteLabel": {
+        "name": "White-label",
+        "price": 50000,
+        "currency": "USD",
+        "description": "Bản quyền sử dụng và tái bán",
+        "features": ["Resell rights", "Custom branding", "Source code access", "Unlimited clients"]
+      }
+    }
+  },
+  
+  "compliance": {
+    "gdpr": {
+      "enabled": true,
+      "dataProtectionOfficer": "dpo@hstai777.com",
+      "privacyPolicyUrl": "/privacy.html",
+      "termsUrl": "/terms.html"
+    },
+    "asean": {
+      "compliant": true,
+      "countries": ["VN", "SG", "MY", "TH", "ID", "PH"]
+    },
+    "global": {
+      "taxCompliant": true,
+      "sanctionScreening": true,
+      "kycRequired": true
+    }
+  },
+  
+  "monitoring": {
+    "uptime": {
+      "enabled": true,
+      "checkInterval": 60
+    },
+    "performance": {
+      "enabled": true,
+      "metrics": ["fcp", "lcp", "fid", "cls"]
+    },
+    "errors": {
+      "enabled": true,
+      "sentryDsn": "https://77777777777777777777777777777777@sentry.io/777777"
+    }
+  },
+  
+  "backup": {
+    "enabled": true,
+    "schedule": "daily",
+    "retentionDays": 30,
+    "locations": ["local", "cloud"]
+  }
+}
